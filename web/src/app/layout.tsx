@@ -13,7 +13,11 @@ import Script from 'next/script';
 
 import { AuthProvider } from '@/shared/components/AuthProvider';
 import { ThemeProvider } from '@/shared/components/ThemeProvider';
-import { QueryProvider, NotificationProvider } from '@shared/providers';
+import {
+  QueryProvider,
+  NotificationProvider,
+  SessionExpiryHandler,
+} from '@shared/providers';
 
 import './globals.css';
 
@@ -110,7 +114,10 @@ export default function RootLayout({
         <QueryProvider>
           <AuthProvider>
             <ThemeProvider>
-              <NotificationProvider>{children}</NotificationProvider>
+              <NotificationProvider>
+                <SessionExpiryHandler />
+                {children}
+              </NotificationProvider>
             </ThemeProvider>
           </AuthProvider>
         </QueryProvider>

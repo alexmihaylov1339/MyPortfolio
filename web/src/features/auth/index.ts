@@ -3,4 +3,4 @@ export { LoginForm } from './login';
 export { RegisterForm } from './register';
 export { ForgotPasswordForm } from './forgot-password';
 export { ResetPasswordForm } from './reset-password';
-export { LogoutButton, UpdateAccountForm } from './account';
+export { LogoutButton, NavAccount, UpdateAccountForm } from './account';

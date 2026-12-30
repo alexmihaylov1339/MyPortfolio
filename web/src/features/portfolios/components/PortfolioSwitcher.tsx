@@ -36,7 +36,7 @@ export default function PortfolioSwitcher() {
       <button
         type="button"
         onClick={() => setIsOpen((open) => !open)}
-        className="flex cursor-pointer items-center gap-1 rounded-[var(--radius-control)] border border-line-soft px-2.5 py-1 text-sm font-medium text-ink-strong transition hover:border-line"
+        className="flex cursor-pointer items-center gap-1 whitespace-nowrap rounded-[var(--radius-control)] border border-line-soft px-2.5 py-1 text-sm font-medium text-ink-strong transition hover:border-line"
       >
         {selectedPortfolio.name}
         <span className="text-ink-faint">{isOpen ? '▲' : '▼'}</span>

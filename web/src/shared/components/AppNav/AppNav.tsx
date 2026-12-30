@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
 import { APP_ROUTES } from '@shared/constants';
+import { NavAccount } from '@features/auth';
 import { PortfolioSwitcher } from '@features/portfolios/components';
 import ThemeSwitcher from '../ThemeSwitcher/ThemeSwitcher';
 
@@ -20,7 +21,7 @@ export default function AppNav() {
 
   return (
     <nav className="border-b border-line-nav bg-surface-nav">
-      <div className="mx-auto flex max-w-6xl items-center gap-6 px-6 py-3">
+      <div className="mx-auto flex max-w-7xl items-center gap-6 px-6 py-3">
         <span className="text-sm font-semibold text-brand-ink [font-family:var(--font-display)]">
           MyPortfolio
         </span>
@@ -47,6 +48,7 @@ export default function AppNav() {
           })}
         </ul>
         <ThemeSwitcher />
+        <NavAccount />
       </div>
     </nav>
   );
