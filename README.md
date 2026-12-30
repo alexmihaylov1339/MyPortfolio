@@ -37,7 +37,7 @@ Personal stock portfolio tracker. Positions are entered manually (Revolut + IBKR
    npm run dev
    ```
 
-   Frontend: http://localhost:3000 — API: http://localhost:3001
+   Frontend: http://localhost:3000 — API: http://localhost:4001
 
 ## Docs
 
